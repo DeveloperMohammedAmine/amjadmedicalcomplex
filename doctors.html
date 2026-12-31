@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجمع الأمجاد الطبي | الأطباء</title>
+  <meta name="description" content="مجمع الأمجاد الطبي — رعاية صحية متكاملة لك ولعائلتك.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>📍 مكة المكرمة – حي العزيزية، طريق الملك عبدالله</span>
+      <span>🕗 يوميًا من 8 صباحًا حتى 12 منتصف الليل</span>
+      <span class="emergency">🚑 الطوارئ: 997</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="شعار مجمع الأمجاد الطبي">
+        <div>
+          <strong>مجمع الأمجاد الطبي</strong>
+          <small>AL-AMJAD MEDICAL COMPLEX</small>
+        </div>
+      </a>
+      <button class="menu-btn" aria-label="القائمة">☰</button>
+      <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="departments.html">العيادات</a>
+        <a href="doctors.html" class="active">الأطباء</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>أطباؤنا</h1>
+      <p>نخبة من الاستشاريين والأخصائيين في خدمتك</p>
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a> / الأطباء</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="active" data-filter="all">الكل</button>
+        <button data-filter="kids">الأطفال</button>
+        <button data-filter="internal">الباطنية</button>
+        <button data-filter="dental">الأسنان</button>
+        <button data-filter="women">النساء والولادة</button>
+        <button data-filter="bones">العظام</button>
+      </div>
+      <div class="grid grid-4">
+        <div class="card doctor reveal" data-dept="kids"><div class="avatar">أ</div><div class="body"><h3>د. أحمد مشعل</h3><div class="spec">استشاري طب الأطفال</div><div class="meta"><span class="chip">15 سنة خبرة</span><span class="chip">الغرفة 1</span></div></div></div>
+        <div class="card doctor reveal" data-dept="kids"><div class="avatar female">ن</div><div class="body"><h3>د. نورة السبيعي</h3><div class="spec">أخصائية طب الأطفال</div><div class="meta"><span class="chip">8 سنوات خبرة</span><span class="chip">الغرفة 2</span></div></div></div>
+        <div class="card doctor reveal" data-dept="internal"><div class="avatar">خ</div><div class="body"><h3>د. خالد الحربي</h3><div class="spec">استشاري الباطنية والسكري</div><div class="meta"><span class="chip">18 سنة خبرة</span><span class="chip">الغرفة 5</span></div></div></div>
+        <div class="card doctor reveal" data-dept="internal"><div class="avatar">ف</div><div class="body"><h3>د. فهد القحطاني</h3><div class="spec">أخصائي الباطنية</div><div class="meta"><span class="chip">10 سنوات خبرة</span><span class="chip">الغرفة 6</span></div></div></div>
+        <div class="card doctor reveal" data-dept="dental"><div class="avatar female">ر</div><div class="body"><h3>د. ريم الدوسري</h3><div class="spec">استشارية تقويم الأسنان</div><div class="meta"><span class="chip">12 سنة خبرة</span><span class="chip">الغرفة 9</span></div></div></div>
+        <div class="card doctor reveal" data-dept="dental"><div class="avatar">م</div><div class="body"><h3>د. محمد الشهري</h3><div class="spec">أخصائي زراعة الأسنان</div><div class="meta"><span class="chip">9 سنوات خبرة</span><span class="chip">الغرفة 10</span></div></div></div>
+        <div class="card doctor reveal" data-dept="women"><div class="avatar female">س</div><div class="body"><h3>د. سارة العمري</h3><div class="spec">استشارية النساء والولادة</div><div class="meta"><span class="chip">16 سنة خبرة</span><span class="chip">الغرفة 12</span></div></div></div>
+        <div class="card doctor reveal" data-dept="bones"><div class="avatar">ع</div><div class="body"><h3>د. عبدالله الزهراني</h3><div class="spec">استشاري جراحة العظام</div><div class="meta"><span class="chip">20 سنة خبرة</span><span class="chip">الغرفة 15</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0;">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2>اختر طبيبك واحجز موعدك</h2>
+          <p>تواصل معنا وسنرتب لك أقرب موعد متاح مع الطبيب المناسب.</p>
+        </div>
+        <a href="contact.html" class="btn btn-light">احجز موعدًا</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="img/logo.svg" alt="">
+            <div><strong>مجمع الأمجاد الطبي</strong><small>AL-AMJAD MEDICAL COMPLEX</small></div>
+          </a>
+          <p class="about">رعاية صحية متكاملة بأيدي نخبة من الأطباء، وبأحدث التقنيات الطبية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="departments.html">العيادات</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>العيادات</h4>
+          <ul>
+            <li>طب الأطفال</li>
+            <li>الباطنية</li>
+            <li>الأسنان</li>
+            <li>النساء والولادة</li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li dir="ltr" style="text-align:right;">📞 920012345</li>
+            <li>✉️ info@alamjad-medical.sa</li>
+            <li>📍 مكة المكرمة – حي العزيزية</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="copy">© <span data-year></span> مجمع الأمجاد الطبي. جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

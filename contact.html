@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجمع الأمجاد الطبي | تواصل معنا</title>
+  <meta name="description" content="مجمع الأمجاد الطبي — رعاية صحية متكاملة لك ولعائلتك.">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <span>📍 مكة المكرمة – حي العزيزية، طريق الملك عبدالله</span>
+      <span>🕗 يوميًا من 8 صباحًا حتى 12 منتصف الليل</span>
+      <span class="emergency">🚑 الطوارئ: 997</span>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="brand">
+        <img src="img/logo.svg" alt="شعار مجمع الأمجاد الطبي">
+        <div>
+          <strong>مجمع الأمجاد الطبي</strong>
+          <small>AL-AMJAD MEDICAL COMPLEX</small>
+        </div>
+      </a>
+      <button class="menu-btn" aria-label="القائمة">☰</button>
+      <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">من نحن</a>
+        <a href="departments.html">العيادات</a>
+        <a href="doctors.html">الأطباء</a>
+        <a href="contact.html" class="active">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1>تواصل معنا</h1>
+      <p>نسعد بخدمتك والإجابة على استفساراتك</p>
+      <div class="breadcrumb"><a href="index.html">الرئيسية</a> / تواصل معنا</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-4 contact-info">
+        <div class="card reveal"><div class="icon">📞</div><div><h3>الهاتف الموحد</h3><p dir="ltr" style="text-align:right;">920012345</p></div></div>
+        <div class="card reveal"><div class="icon">💬</div><div><h3>واتساب</h3><p dir="ltr" style="text-align:right;">0550000000</p></div></div>
+        <div class="card reveal"><div class="icon">✉️</div><div><h3>البريد</h3><p>info@alamjad-medical.sa</p></div></div>
+        <div class="card reveal"><div class="icon">📍</div><div><h3>العنوان</h3><p>مكة المكرمة – حي العزيزية</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section white">
+    <div class="container grid grid-2">
+      <div class="reveal">
+        <div class="section-head" style="text-align:start;margin:0 0 24px;">
+          <span class="tag">طلب موعد</span>
+          <h2>احجز موعدك</h2>
+          <p>املأ البيانات وسيتواصل معك فريق الاستقبال لتأكيد الموعد.</p>
+        </div>
+        <form id="contact-form">
+          <div class="row">
+            <div><label for="name">الاسم الكامل</label><input id="name" type="text" required placeholder="مثال: محمد أحمد"></div>
+            <div><label for="phone">رقم الجوال</label><input id="phone" type="tel" required placeholder="05xxxxxxxx" dir="ltr" style="text-align:right;"></div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="dept">العيادة</label>
+              <select id="dept" required>
+                <option value="">اختر العيادة</option>
+                <option>عيادة الأطفال</option>
+                <option>الباطنية</option>
+                <option>الأسنان</option>
+                <option>النساء والولادة</option>
+                <option>العظام</option>
+                <option>الجلدية والتجميل</option>
+              </select>
+            </div>
+            <div><label for="date">التاريخ المفضل</label><input id="date" type="date"></div>
+          </div>
+          <label for="msg">ملاحظات</label>
+          <textarea id="msg" placeholder="اكتب أي ملاحظة تود إضافتها..."></textarea>
+          <button type="submit" class="btn btn-primary">إرسال الطلب</button>
+          <div class="form-msg">✅ تم استلام طلبك بنجاح، سيتواصل معك فريقنا قريبًا. (نسخة عرض فقط)</div>
+        </form>
+      </div>
+      <div class="map reveal">
+        <div>
+          <div class="pin">📍</div>
+          <p>مجمع الأمجاد الطبي</p>
+          <p style="color:#6b7280;font-weight:400;">مكة المكرمة – حي العزيزية، طريق الملك عبدالله</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="img/logo.svg" alt="">
+            <div><strong>مجمع الأمجاد الطبي</strong><small>AL-AMJAD MEDICAL COMPLEX</small></div>
+          </a>
+          <p class="about">رعاية صحية متكاملة بأيدي نخبة من الأطباء، وبأحدث التقنيات الطبية.</p>
+        </div>
+        <div>
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="departments.html">العيادات</a></li>
+            <li><a href="doctors.html">الأطباء</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>العيادات</h4>
+          <ul>
+            <li>طب الأطفال</li>
+            <li>الباطنية</li>
+            <li>الأسنان</li>
+            <li>النساء والولادة</li>
+          </ul>
+        </div>
+        <div>
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li dir="ltr" style="text-align:right;">📞 920012345</li>
+            <li>✉️ info@alamjad-medical.sa</li>
+            <li>📍 مكة المكرمة – حي العزيزية</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="copy">© <span data-year></span> مجمع الأمجاد الطبي. جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
